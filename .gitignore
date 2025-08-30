@@ -1,0 +1,10 @@
+# venv
+.venv/
+# python cache
+__pycache__/
+*.pyc
+# editors
+.vscode/
+.idea/
+# os
+.DS_Store
